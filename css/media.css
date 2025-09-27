@@ -1,0 +1,30 @@
+
+/* To match the website xl container width */
+@media (min-width: 1200px){
+   .container{
+    width: 1200px;
+   } 
+}
+/* To match the website xl container width */
+
+
+
+
+@media (max-width: 768px){
+  .static{
+   font-size: 20px;
+  }
+  .header-text h5 {
+  font-size: 35px;
+  font-weight: 800;
+}
+}
+@media (min-width: 769px){
+  .static{
+   font-size: 60px;
+  }
+    .header-text h5 {
+  font-size: 50px;
+  font-weight: 800;
+}
+}

@@ -1,0 +1,149 @@
+@keyframes moving-words {
+  2% {
+    content: 'D|';
+  }
+  5% {
+    content: 'De|';
+  }
+  7% {
+    content: 'Dev|';
+  }
+  10% {
+    content: 'Deve|';
+  }
+  12% {
+    content: 'Devel|';
+  }
+  13% {
+    content: 'Devel|';
+  }
+  14% {
+    content: 'Develo|';
+  }
+  15% {
+    content: 'Develop|';
+  }
+  16% {
+    content: 'Develope|';
+  }
+  19% {
+    content: 'Developer|';
+  }
+  21% {
+    content: 'Developer|';
+  }
+  23% {
+    content: 'Develope|';
+  }
+  25% {
+    content: 'Develop|';
+  }
+  26% {
+    content: 'Develop|';
+  }
+  28% {
+    content: 'Develo|';
+  }
+  30% {
+    content: 'Devel|';
+  }
+  31% {
+    content: 'Deve|';
+  }
+  33% {
+    content: 'Dev|';
+  }
+  34% {
+    content: 'D|';
+  }
+  35% {
+    content: '|';
+  }
+  36% {
+    content: '|';
+  }
+  37% {
+    content: 'L|';
+  }
+  39% {
+    content: 'La|';
+  }
+  41% {
+    content: 'Lar|';
+  }
+  43% {
+    content: 'Larr|';
+  }
+  45% {
+    content: 'Larry|';
+  }
+  47% {
+    content: 'Larry |';
+  }
+  48% {
+    content: 'Larry D|';
+  }
+  49% {
+    content: 'Larry Da|';
+  }
+  50% {
+    content: 'Larry Da|';
+  }
+  51% {
+    content: 'Larry Dan|';
+  }
+  53% {
+    content: 'Larry Dani|';
+  }
+  55% {
+    content: 'Larry Danie|';
+  }
+  56% {
+    content: 'Larry Daniel|';
+  }
+  57% {
+    content: 'Larry Daniels|';
+  }
+  59% {
+    content: 'Larry Daniels|';
+  }
+  61% {
+    content: 'Larry Daniel|';
+  }
+  62% {
+    content: 'Larry Danie|';
+  }
+  64% {
+    content: 'Larry Dani|';
+  }
+  66% {
+    content: 'Larry Dan|';
+  }
+  68% {
+    content: 'Larry Da|';
+  }
+  70% {
+    content: 'Larry D|';
+  }
+  72% {
+    content: 'Larry |';
+  }
+  74% {
+    content: 'Larr|';
+  }
+  76% {
+    content: 'Lar|';
+  }
+  78% {
+    content: 'La|';
+  }
+  80% {
+    content: 'L|';
+  }
+  82% {
+    content: '|';
+  }
+  84% {
+    content: '|';
+  }
+}
